@@ -27,8 +27,6 @@ class Waiter:
     def rename(self, name):
         self.name = name
 
-
-
 def add_swap_request(array, name=None):
     new_user = Waiter(name)
     array.append(new_user)
@@ -39,8 +37,8 @@ def print_requests(array):
     for user in array:
         user.update_status()
         pos += 1
-        print(f"[№{pos}] [{user.status}] {user.swaper} --> {user.name}" ,  f"[q{user.pos}]" if user.pos else "")
-        print(f"Roblox name: {user.roblox}")
+        print(f"[№{pos}] [{getattr(user, 'status')}] {getattr(user, 'swaper')} --> {getattr(user, 'name')}" ,  f"[q{getattr(user, 'pos')}]" if user.pos else "")
+        print(f"Roblox name: {getattr(user, 'roblox')}")
         print()
     print(f"\n{get_time()}\n")
 

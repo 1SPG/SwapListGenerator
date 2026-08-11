@@ -33,10 +33,10 @@ while True:
             get_help(redaction)
             match action, string:
                 case "add_roblox", _ if len(string) == 1:
-                    target.add_roblox(str(string))
+                    target.add_roblox(string[0])
 
                 case "add_swaper", _ if len(string) == 1:
-                    target.add_swaper(str(string))
+                    target.add_swaper(string[0])
 
                 case "rewr", _:
                     redaction = False
